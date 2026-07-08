@@ -30,6 +30,7 @@ I'm still learning every day, but I'm excited about the journey and always looki
 ## 📈 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=ramkrishnay2024-star&show_icons=true&theme=github-dark)
-
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ramkrishnay2024-star&layout=compact&theme=github-dark)
+-----------------------------------------------------------
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ramkrishnay2024-star&theme=github-dark&hide_border=true)
+-----------------------------------------------------------
 
